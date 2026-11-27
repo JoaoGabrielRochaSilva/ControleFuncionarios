@@ -1,0 +1,42 @@
+# ===== Gradle =====
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===== Kotlin =====
+.kotlin/
+
+# ===== Android Studio / IntelliJ =====
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ===== Configuração local da máquina =====
+local.properties
+
+# ===== Firebase (credenciais do projeto) =====
+# Cada pessoa baixa o seu próprio arquivo no console do Firebase.
+# Use o google-services.json.example como modelo.
+google-services.json
+
+# ===== Assinatura de APK/AAB =====
+*.jks
+*.keystore
+keystore.properties
+
+# ===== Artefatos de build =====
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ===== Logs =====
+*.log
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
